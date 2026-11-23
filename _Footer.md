@@ -1,0 +1,1 @@
+**CloudSentinel `v1.0.0`** — Security Intelligence Workspace · Authored by **[Anand Binu Arjun](https://abarjun.online)** · [GitHub Repository](https://github.com/AnandBinuArjun/cloundsentinel) · Licensed under [Apache 2.0](https://github.com/AnandBinuArjun/cloundsentinel/blob/main/LICENSE)
